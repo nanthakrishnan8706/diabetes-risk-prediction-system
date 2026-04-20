@@ -1,0 +1,52 @@
+body {
+    background: #000;
+    color: #fff;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Cards */
+.glass-card {
+    background: #0a0a0a;
+    border: 1px solid #222;
+    border-radius: 12px;
+    padding: 25px;
+}
+
+/* INPUT FIX */
+input {
+    background: #111 !important;
+    border: 1px solid #444 !important;
+    color: #fff !important;   /* 🔥 TEXT FIX */
+}
+
+input::placeholder {
+    color: #aaa !important;   /* 🔥 VISIBLE PLACEHOLDER */
+}
+
+/* Bootstrap override */
+.form-control {
+    color: #fff !important;
+    background-color: #111 !important;
+}
+
+/* Button */
+.btn-dark-pro {
+    background: #fff;
+    color: #000;
+    border: none;
+    font-weight: bold;
+}
+
+.btn-dark-pro:hover {
+    background: #ccc;
+}
+
+/* Table */
+table {
+    color: #fff;
+}
+
+/* Fix headings */
+h1, h2, h3, h5, h6 {
+    color: #fff;
+}
